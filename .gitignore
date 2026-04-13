@@ -1,0 +1,5 @@
+# Ignore backend virtual environment
+backend/myenv/
+
+# Ignore frontend dependencies
+frontend/node_modules/
